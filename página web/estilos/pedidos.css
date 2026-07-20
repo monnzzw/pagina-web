@@ -1,0 +1,128 @@
+body{
+    background-color: #F5E6C8;
+    margin: 0;
+}
+
+@font-face {
+    font-family: 'culturatica';
+    src: url(/fonts/Aaron\ Sans.ttf);
+}
+
+h1{
+    color: #444;
+    text-align: center;
+    font-family: culturatica;
+    padding: 25px;
+}
+
+
+p{
+    color: #444;
+    font-family: culturatica;
+    font-size: 24px;
+    text-align: justify;
+}
+
+.menu{
+    width: 900px;
+    margin: 0 auto;
+}
+
+.menu img{
+    width: 150px;
+    height: 72px;
+    position: absolute;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav{
+    float: right;
+}
+
+nav a{
+    font-weight: bold;
+    color: #f8f8f8;
+    margin-left: 10px;
+    padding: 25px;
+    float: left;
+}
+
+header{
+    background-color: #5e5745;
+    margin: 0;
+    width: 100%;
+    clear: both;
+    content: '';
+    display: table;
+}
+
+.footer{
+    background-color: black;
+    color: white;
+    padding: 40px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+
+.footer a{
+    text-align: center;
+    color: #ccc;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.footer p{
+    text-align: center;
+    color: #ccc;
+    text-decoration: none;
+    padding: 10px;
+    font-family: sans-serif;
+}
+
+.section{
+    padding: 3rem;
+    background: #444;
+    color: #ccc;
+    text-align: center;
+}
+
+.section h2{
+    margin-bottom: 1.5rem;
+    font-size: 25px;
+    font-family: culturatica;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.form label{
+    font-family: culturatica;
+    font-size: 18px;
+}
+
+.form input{
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    outline: none;
+    font-family: sans-serif;
+    font-size: 18px;
+}
+
+.form button{
+    background: #F5E6C8;
+    font-family: culturatica;
+    font-size: 18px;
+    border-radius: 15px;
+}
+
